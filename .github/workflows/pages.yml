@@ -26,7 +26,7 @@ jobs:
       - name: Préparer le site
         run: |
           mkdir -p _site
-          cp -r index.html .nojekyll img _site/
+          cp -r index.html .nojekyll img go _site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
